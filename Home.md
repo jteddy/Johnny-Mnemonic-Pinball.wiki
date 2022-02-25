@@ -1,18 +1,8 @@
-Welcome to the Johnny-Mnemonic-Pinball wiki!
+# Johnny Mnemonic Pinball
 Restoration and Troubleshooting Notes
 
-# Mods
-
-## Instruction Card
-http://www.pinballcards.com/Search?submit_form=0&search=johnny+mnemonic
-
-## ColorDMD
-
-## Lighting
-- LED Spotlights?
-
-## Decals
-
+## Upgrades
+### EPROM Game Rom V1.2R
 #Code
 EPROMS?
 For WPCs and later
@@ -21,12 +11,32 @@ For WPCs and later
 27c020/27c2001
 27c040/27c4001
 27c080/27c801
-# Repairs
-## Fuses
+## Mods
+
+### Instruction Card
+Printout instruction card from:
+http://www.pinballcards.com/Search?submit_form=0&search=johnny+mnemonic
+
+### ColorDMD
+
+### Lighting
+- LED Spotlights?
+
+## Body Restoration
+### Decals
+
+## Repairs and Issues Encountered
+## Glove not Grabbing
+
 Solenoid tests 1-7 failed
 
-Part Number|Part|
-5731-10356-00|F101-F105,F116|Fuse S-B, 3A 250V
+| Part Number   | Part           |                   |
+| ------------- | -------------- | ----------------- |
+| 5731-10356-00 | F101-F105,F116 | Fuse S-B, 3A 250V |
+
+Purchased form [Jaycar Electronics 3AG / SBLOW 3A 32x6mm $1.45](https://www.jaycar.com.au/1-5a-3ag-slow-blow-fuse/p/SF2227)
 
 # Links
 [Johnny Mnemonic Owner's Club](https://pinside.com/pinball/forum/topic/johnny-mnemonic-is-there-an-owners-club-yet)
+
+[IPDB Johnny Mnemonic](https://www.ipdb.org/machine.cgi?id=3683)
