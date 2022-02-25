@@ -47,4 +47,4 @@ Purchased form [Jaycar Electronics 3AG / SBLOW 3A 32x6mm $1.45](https://www.jayc
 
 ## Spare Parts
 - https://www.ministryofpinball.com/en/catalogsearch/result/?q=johnny+mnemonic
-- 
+- https://www.pinball.center/en/shop/pinball-parts-by-game/johnny-mnemonic/3386/game-rom-for-johnny-mnemonic-1.2-u6
