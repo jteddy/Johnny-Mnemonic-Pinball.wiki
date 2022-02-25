@@ -5,12 +5,16 @@ Restoration and Troubleshooting Notes
 ### EPROM Game Rom V1.2R
 #Code
 EPROMS?
-For WPCs and later
 
-27c010/27c1001
-27c020/27c2001
-27c040/27c4001
-27c080/27c801
+
+Version 1.2
+Date: October 31, 1995
+U6: Checksum: FD12 (R – Regular)
+U6: Checksum: DB12 (B – Belgium/Canada)
+
+27c040-12
+EP9236481
+
 ## Mods
 
 ### Instruction Card
@@ -19,8 +23,12 @@ http://www.pinballcards.com/Search?submit_form=0&search=johnny+mnemonic
 
 ### ColorDMD
 
+https://shop.colordmd.com/colordmd-replacement-display-for-johnny-mnemonic-pinball-machine/
+
+
 ### Lighting
 - LED Spotlights?
+All UltiFlux LED's have a build in AC-DC rectifier and condensator to avoid flickering and ghosting!
 
 ## Body Restoration
 ### Decals
