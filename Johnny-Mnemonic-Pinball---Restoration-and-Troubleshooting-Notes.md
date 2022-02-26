@@ -45,8 +45,8 @@ Purchased form [Jaycar Electronics 3AG / SBLOW 3A 32x6mm $1.45](https://www.jayc
 [IPDB Johnny Mnemonic](https://www.ipdb.org/machine.cgi?id=3683)
 
 ## Restoration Links
-[A&F Pinball Restorations - Johnny Mnemonic](https://www.afpinball.com/restorations/johnny-mnemonic)
-[A&F Pinball Restorations - Johnny Mnemonic #2](https://www.afpinball.com/restorations/johnny-mnemonic-2)
+- [A&F Pinball Restorations - Johnny Mnemonic](https://www.afpinball.com/restorations/johnny-mnemonic)
+- [A&F Pinball Restorations - Johnny Mnemonic #2](https://www.afpinball.com/restorations/johnny-mnemonic-2)
 
 ## Spare Parts
 - https://www.ministryofpinball.com/en/catalogsearch/result/?q=johnny+mnemonic
