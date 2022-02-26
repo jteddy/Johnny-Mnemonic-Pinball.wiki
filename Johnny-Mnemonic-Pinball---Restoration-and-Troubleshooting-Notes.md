@@ -21,8 +21,7 @@ Printout instruction card from:
 http://www.pinballcards.com/Search?submit_form=0&search=johnny+mnemonic
 
 ## ColorDMD
-
-https://shop.colordmd.com/colordmd-replacement-display-for-johnny-mnemonic-pinball-machine/
+- https://shop.colordmd.com/colordmd-replacement-display-for-johnny-mnemonic-pinball-machine/
 
 
 ## Lighting
@@ -32,7 +31,14 @@ All UltiFlux LED's have a build in AC-DC rectifier and condensator to avoid flic
 # Body Restoration
 ## Decals
 
-# Repairs and Issues Encountered
+# Game Upgrades, Repairs and Issues Encountered
+
+## Batteries vs NVRAM
+[PinSide - Installing Barakandl's NVRAM Battery Eliminator- Vid's Review](https://pinside.com/pinball/forum/topic/installing-barakandls-nvram-battery-eliminator-vids-review)
+Andrew "Barakandl" here on pinside, sells RAMTRON FM1608 NVRAM chips that eliminate the need for batteries.
+They cost (depending on how many you buy) $8-12 USD. This makes for a VERY affordable solution.
+
+
 ## Glove not Grabbing
 
 Solenoid tests 1-7 failed
@@ -44,9 +50,8 @@ Solenoid tests 1-7 failed
 Purchased form [Jaycar Electronics 3AG / SBLOW 3A 32x6mm $1.45](https://www.jaycar.com.au/1-5a-3ag-slow-blow-fuse/p/SF2227)
 
 # Links
-[Johnny Mnemonic Owner's Club](https://pinside.com/pinball/forum/topic/johnny-mnemonic-is-there-an-owners-club-yet)
-
-[IPDB Johnny Mnemonic](https://www.ipdb.org/machine.cgi?id=3683)
+- [Johnny Mnemonic Owner's Club](https://pinside.com/pinball/forum/topic/johnny-mnemonic-is-there-an-owners-club-yet)
+- [IPDB Johnny Mnemonic](https://www.ipdb.org/machine.cgi?id=3683)
 
 ## Restoration Links
 - [A&F Pinball Restorations - Johnny Mnemonic](https://www.afpinball.com/restorations/johnny-mnemonic)
