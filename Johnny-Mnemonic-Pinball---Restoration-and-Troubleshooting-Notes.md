@@ -11,6 +11,11 @@ U6: Checksum: DB12 (B – Belgium/Canada)
 - V1.1R
 - 27c040-12 / EP9236481
 
+What is in it?
+IC 27C040-12 EPROM 4M-Bit 120ns CMOS Ultraviolet Erasable Programmable Rom / 32 pin
+
+**Atmel AT27C040** are 70ns read time.
+
 **ROM Downloads**
 - http://www.robertwinter.com/pinball/dotcom/tech/wpcroms.html
 
@@ -88,7 +93,7 @@ Purchased form [Jaycar Electronics 3AG / SBLOW 3A 32x6mm $1.45](https://www.jayc
 - https://www.ministryofpinball.com/en/catalogsearch/result/?q=johnny+mnemonic
 - https://www.pinball.center/en/shop/pinball-parts-by-game/johnny-mnemonic/3386/game-rom-for-johnny-mnemonic-1.2-u6
 - https://www.marcospecialties.com/control/keywordsearch?SEARCH_STRING=JOHNNY+MNEMONIC+
-- 
+- https://www.pinballspareparts.com.au/
 
 # ROM Revision History
        Version 1.2
