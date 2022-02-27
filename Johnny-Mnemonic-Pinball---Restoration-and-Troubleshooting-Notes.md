@@ -54,6 +54,11 @@ They cost (depending on how many you buy) $8-12 USD. This makes for a VERY affor
 - 6264 NVRAM Module
 - 
 
+![](https://i.imgur.com/x3LqF0U.png)
+- Sharp
+- LH5268A-10LL
+- 9519 5 DC
+
 **Buy From**
 
 - https://nvram.weebly.com/
