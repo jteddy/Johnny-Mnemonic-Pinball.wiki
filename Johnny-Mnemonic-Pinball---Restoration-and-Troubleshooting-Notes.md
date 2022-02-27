@@ -11,6 +11,9 @@ U6: Checksum: DB12 (B – Belgium/Canada)
 - V1.1R
 - 27c040-12 / EP9236481
 
+**READ THIS**
+- https://www.flippers.be/basics/101_eproms.html
+
 What is in it?
 IC 27C040-12 EPROM 4M-Bit 120ns CMOS Ultraviolet Erasable Programmable Rom / 32 pin
 
