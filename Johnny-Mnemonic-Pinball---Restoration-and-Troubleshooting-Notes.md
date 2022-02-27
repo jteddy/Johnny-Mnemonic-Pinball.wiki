@@ -1,12 +1,12 @@
 # Upgrades
 ## EPROM Game Rom V1.2R
-
+`
 **Latest Version**
 Version 1.2
 Date: October 31, 1995
 U6: Checksum: FD12 (R – Regular)
 U6: Checksum: DB12 (B – Belgium/Canada)
-
+`
 **EPROM In My Machine**
 - V1.1R
 - 27c040-12 / EP9236481
