@@ -52,7 +52,7 @@ They cost (depending on how many you buy) $8-12 USD. This makes for a VERY affor
 - 1pc 6116 NVRAM Adapter - FM16W08 SMT to DIP24 - $15 + $2 shipping
 - 16 adapter FM16W08 SMT to DIP24
 - 6264 NVRAM Module
-- 
+- [Aliexpress - FM1608-120-PG](https://www.aliexpress.com/item/4000626844449.html?spm=a2g0o.cart.0.0.43803c00NZzZ2O&mp=1)
 
 ![](https://i.imgur.com/x3LqF0U.png)
 - Sharp
