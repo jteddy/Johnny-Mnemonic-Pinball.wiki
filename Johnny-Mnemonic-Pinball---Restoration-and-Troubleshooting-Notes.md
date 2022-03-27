@@ -1,5 +1,19 @@
+References
+
+Up to 
+
+https://pinside.com/pinball/forum/topic/johnny-mnemonic-is-there-an-owners-club-yet/page/9
+
+
+
+- https://pinside.com/pinball/forum/topic/jm-restore
+- http://iobium.com/rebuilding_the_monster_bash_drac.htm
+- https://blondihacks.com/johnny-more-button-repairs/
+
 # Upgrades
+
 ## EPROM Game Rom V1.2R
+
 ```
 **Latest Version**
 Version 1.2
@@ -7,24 +21,76 @@ Date: October 31, 1995
 U6: Checksum: FD12 (R – Regular)
 U6: Checksum: DB12 (B – Belgium/Canada)
 ```
-**EPROM In My Machine**
+**EPROM In My Machine on Purchase**
+
 - V1.1R
 - 27c040-12 / EP9236481
 
-**READ THIS**
+**What is this chip?**
+
+4M, 120ns read time, 32 pin
+
+**Other Chips to Consider**
+
+- **Atmel AT27C040** - 70ns read time.
+- 27C4001
+- AT27C040-70PU
+- W2E040
+- W27C512 
+
+**References**
+
 - https://www.flippers.be/basics/101_eproms.html
 
-What is in it?
-IC 27C040-12 EPROM 4M-Bit 120ns CMOS Ultraviolet Erasable Programmable Rom / 32 pin
-
-**Atmel AT27C040** are 70ns read time.
-
 **ROM Downloads**
-- http://www.robertwinter.com/pinball/dotcom/tech/wpcroms.html
+
+- [WPC ROMs - robertwinter.com](http://www.robertwinter.com/pinball/dotcom/tech/wpcroms.html)
+
+- [IPDB Johnny Mnemonic](https://www.ipdb.org/machine.cgi?id=3683)
+
+# Tools
+
+## EEProm Programmer
+
+- TL866 II Plus USB 2.0
+
+**Software**
+
+- Minipro CLI - https://gitlab.com/DavidGriffith/minipro
+  - https://github.com/blurpy/minipro
+- http://www.autoelectric.cn/en/tl866_main.html
+- 
+
+## Desolder Station
+
+- [Pro'sKit SS-331H](https://au.banggood.com/ProsKit-SS-331H-Electric-Solder-Sucker-Desoldering-Device-Anti-static-High-Power-Strong-Suction-Desoldering-Pump-for-PCB-Circuit-Board-Repair-p-1375060.html?cur_warehouse=AU&rmmds=search)
+
+## FAN
+
+- [FA-400](https://au.banggood.com/220V-Solder-Smoke-Absorber-Remover-Fume-Extractor-Air-Filter-Fan-For-Soldering--p-1234180.html?cur_warehouse=AU&rmmds=search)
+
+## Ultrasonic Cleaner
+
+- [Vevor Ultrasonic Cleaner](https://www.aliexpress.com/item/1005002848036769.html)
 
 # Mods
 
+## Pushbuttons
+
+- Launch Ball
+- 
+
+## Speaker Grill
+
+
+
+## Powder Coat Legs
+
+- Candy Blue - https://pinside.com/pinball/forum/topic/johnny-mnemonic-is-there-an-owners-club-yet#post-720135
+- 
+
 ## Instruction Card
+
 Printout instruction card from:
 http://www.pinballcards.com/Search?submit_form=0&search=johnny+mnemonic
 
@@ -35,6 +101,45 @@ http://www.pinballcards.com/Search?submit_form=0&search=johnny+mnemonic
 ## Lighting
 - LED Spotlights?
 All UltiFlux LED's have a build in AC-DC rectifier and condensator to avoid flickering and ghosting!
+- Frosted CT in the GI. 2 x LED Dome Tops
+- Green light strip at shooting ramp
+
+## Rubbers
+
+- Flippers - 
+
+## Key Chain
+
+Examples
+
+- https://pinside.com/pinball/forum/topic/johnny-mnemonic-is-there-an-owners-club-yet/page/4#post-1232645
+
+## Glass
+
+
+
+## Spinner Replacement
+
+
+
+## Game Blades
+- https://mezelmods.com/products/johnny-mnemonic-gameblades?_pos=1&_sid=a776e28a4&_ss=r
+- 
+
+
+
+## Dolphin Mod
+
+- https://pinside.com/pinball/forum/topic/jm-dolphin-mod
+
+## Cheats
+
+- https://pinside.com/pinball/forum/topic/johnny-mnemonic-is-there-an-owners-club-yet/page/5#post-1268930
+- https://pinside.com/pinball/forum/topic/johnny-mnemonic-is-there-an-owners-club-yet/page/6#post-1273333
+- You can enable/disable MK3 codes in the settings.
+- https://pinside.com/pinball/forum/topic/johnny-mnemonic-is-there-an-owners-club-yet/page/6#post-1299765
+
+
 
 # Body Restoration
 ## Decals
@@ -43,6 +148,12 @@ All UltiFlux LED's have a build in AC-DC rectifier and condensator to avoid flic
 \- [ebay.com link: itm](https://ebay.com/itm/303651822380?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5337059215&customid=&toolid=10001&mkevt=1)
 \- https://www.pinball.center/en/shop/pinball-parts-by-game/johnny-mnemonic/9955/cabinet-decal-set-for-johnny-mnemonic?c=2101
 \- https://classic-arcades.com/shop?keywords=johnny&olsPage=products%2Findianapolis-500-decals-next-gen FAULTY
+
+
+
+# Midnight Madness
+
+clock to 11:58 and play a game
 
 
 
@@ -98,104 +209,3 @@ Purchased form [Jaycar Electronics 3AG / SBLOW 3A 32x6mm $1.45](https://www.jayc
 - https://www.marcospecialties.com/control/keywordsearch?SEARCH_STRING=JOHNNY+MNEMONIC+
 - https://www.pinballspareparts.com.au/
 
-# ROM Revision History
-       Version 1.2
-       Date: October 31, 1995
-U6:    Checksum: FD12 (R - Regular)
-U6:    Checksum: DB12 (B - Belgium/Canada)
-
-       This version works with sound revision 1.0.
-
-Changes from revision 1.1:
-
-        Corrected an erroneous error report on hand detected during burn-in.
-    
-        Increased hand popper kick strength slightly for use when
-        hand is broken.
-    
-        Made the matrix award relative position more random.
-    
-        Incorporated new Tournament Mode code fixes.
-
-
-       Version 1.1
-       Date: October 2, 1995
-U6:    Checksum: AF11 (R - Regular)
-U6:    Checksum: 8D11 (B - Belgium/Canada)
-
-       This version works with sound revision 1.0.
-
-Changes from revision 1.0:
-
-        The text "TO ADVANCE YAKUZA" and "POWER MASTER" now fits the
-        display in all languages.
-    
-        Added a ball search delay at the end of Powerdown during the
-        "YOU ARE THE MASTER" speech.
-
-
-       Version 1.0
-       Date: October 2, 1995
-U6:    Checksum: C010 (R - Regular)
-U6:    Checksum: 9E10 (B - Belgium/Canada)
-
-       This is the release of software for production.
-    
-       This version requires sound revision 1.0:
-
-U2:    Checksum: AF00
-U3:    Checksum: BC00
-U4:    Checksum: A400
-U5:    Checksum: B900
-U6:    Checksum: 0F00
-U7:    Checksum: C100
-U8:    Checksum: 0E00
-
-Changes from revision 0.4:
-
-        Added a cyberspace multiball lamp effect.
-    
-        Fixed a condition where the left diverter did not always open
-        following a ball plunge into the jets.
-    
-        Fixed a condition where following the first Cyberspace Multiball,
-        the hand popper shot call arrow would be lit for no reason.
-    
-        Changed the throwing spikes to carry from ball-to-ball until they
-        are completed the first time.
-    
-        Can now cancel buy-in on the launch button.
-    
-        Added a game over lamp effect.
-    
-        Corrected a display error where at game over with multiple players,
-        a portion of the final player up's score would be partially wiped
-        away.
-    
-        Added (non Tournament) hand cabinet button cheat codes. 
-    
-        Changed touch tone multiball jackpot rules to be worth the effort of
-        making the shots.
-    
-        Now the hand is moved to the back during game over to improve the
-        chances of the hand being in an optimal position for shipment.
-    
-        If we determine the hand to be broken, and we are trying to clear
-        the hand popper (except in multiball) the diverter is opened to give
-        the ball additional room to exit.
-    
-        Fixed a condition where the game over music would terminate
-        prematurely.
-    
-        Improved flaky ball-in-hand switch behavior.
-    
-        Changed hand popper behavior to switch to a soft kick after failing
-        to clear, when the hand is not marked bad.
-
-
-       Version 0.4
-       Date: August 25, 1995
-U6:    Checksum: CC04 (R - Regular)
-U6:    Checksum: A204 (B - Belgium/Canada)
-
-       This is the release of software for production of sample games.
