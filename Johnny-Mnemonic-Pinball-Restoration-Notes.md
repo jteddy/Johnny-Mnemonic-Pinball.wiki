@@ -159,7 +159,22 @@ clock to 11:58 and play a game
 
 # Game Upgrades, Repairs and Issues Encountered
 
+
+
 ## Batteries vs NVRAM
+
+
+
+## NVRAM
+
+For NVRAM I ordered
+
+- RAMTRON FM1608 NVRAM (FM1608-120-PG) 
+  - $13.30 for a 5 pack ($2.66 each inc delivery)
+- 28 Pin socket
+
+
+
 [PinSide - Installing Barakandl's NVRAM Battery Eliminator- Vid's Review](https://pinside.com/pinball/forum/topic/installing-barakandls-nvram-battery-eliminator-vids-review)
 Andrew "Barakandl" here on pinside, sells RAMTRON FM1608 NVRAM chips that eliminate the need for batteries.
 They cost (depending on how many you buy) $8-12 USD. This makes for a VERY affordable solution.
@@ -174,15 +189,21 @@ They cost (depending on how many you buy) $8-12 USD. This makes for a VERY affor
 - [Aliexpress - FM1608-120-PG](https://www.aliexpress.com/item/4000626844449.html?spm=a2g0o.cart.0.0.43803c00NZzZ2O&mp=1)
 
 ![](https://i.imgur.com/x3LqF0U.png)
-- Sharp
-- LH5268A-10LL
-- 9519 5 DC
 
-**Buy From**
+**Original Chip Specs**
+
+  ```
+Sharp
+LH5268A-10LL
+9519 5 DC  
+  ```
+
+  
+
+**Online Shops**
 
 - https://nvram.weebly.com/
   - 6264 NVRAM Adapter 
-- 
 
 
 ## Glove not Grabbing
